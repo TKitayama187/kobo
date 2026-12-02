@@ -1,6 +1,6 @@
-// 7d83aea5d0 はビルドごとに変わる。新しい版は待機させ、ページの「更新」で入れ替える。
-const CACHE = "kobo-app-7d83aea5d0";
-const ASSETS = ["./","./index.html","./app.js?v=7d83aea5d0","./app.css?v=7d83aea5d0","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png"];
+// 8b564a7a9b はビルドごとに変わる。新しい版は待機させ、ページの「更新」で入れ替える。
+const CACHE = "kobo-app-8b564a7a9b";
+const ASSETS = ["./","./index.html","./app.js?v=8b564a7a9b","./app.css?v=8b564a7a9b","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: "reload" })))));
